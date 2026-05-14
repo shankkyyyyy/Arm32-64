@@ -1,0 +1,3 @@
+arm-linux-gnueabihf-as -o $2 $1
+arm-linux-gnueabihf-ld -static -o $3 $2
+echo "finished..!!"
